@@ -17,8 +17,8 @@ Lulusan S1 Teknik Informatika dari Universitas Pamulang dan alumni program Pertu
 
 * **S1 Teknik Informatika** — Universitas Pamulang (2022 – Agustus 2026)  
   Fokus studi: Rekayasa Perangkat Lunak, Kecerdasan Buatan (Machine Learning), dan Basis Data. IPK: 3,65.
-* **Pertukaran Mahasiswa Merdeka (PMM Batch 4)** — Universitas Sam Ratulangi, Manado (Januari - Juni 2024)  
-  Program Inbound Kemendikbudristek: Mengikuti perkuliahan lintas fakultas (Teknik Mesin dan FMIPA), eksplorasi budaya dan wawasan kebangsaan melalui Modul Nusantara, serta perancangan antarmuka sistem informasi.
+* **Pertukaran Mahasiswa Merdeka (PMM Batch 4)** — Universitas Sam Ratulangi, Manado (Januari 2024 – Juni 2024)  
+  Program Inbound Kemendikbudristek: Mengikuti perkuliahan lintas fakultas (Teknik Mesin dan FMIPA) serta eksplorasi budaya dan wawasan kebangsaan melalui Modul Nusantara.
 
 ---
 
