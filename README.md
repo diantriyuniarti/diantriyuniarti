@@ -52,7 +52,7 @@ Saya adalah lulusan Sarjana Komputer (S.Kom) dari Universitas Pamulang dengan sp
     <td width="50%">
       <h3 align="center">🧾 Sistem Faktur Penjualan</h3>
       <p align="center">
-        <a href="https://github.com/diantriyuniarti/aistem-faktur-penjualan">
+        <a href="https://github.com/diantriyuniarti/sistem-faktur-penjualan">
           <img src="https://img.shields.io/badge/Sertifikasi-BNSP%20%2F%20LSP%20Programmer-purple" alt="Badge">
         </a>
       </p>
