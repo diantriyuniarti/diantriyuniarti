@@ -1,7 +1,7 @@
 # Dian Tri Yuniarti
 
-Software Developer | Machine Learning & Web Development  
-S1 Teknik Informatika, Universitas Pamulang (2022 – Agustus 2026) | Alumni PMM 4 Universitas Sam Ratulangi, Manado
+Full-Stack & Android Developer | Machine Learning & Web Development  
+Fresh Graduate of S1 Teknik Informatika, Universitas Pamulang (2022 – Agustus 2026) | Alumni PMM 4 Universitas Sam Ratulangi, Manado
 
 Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/dian-tri-yuniarti-367890447](https://www.linkedin.com/in/dian-tri-yuniarti-367890447/) | Email: diantriyuniarti025@gmail.com
 
@@ -9,13 +9,13 @@ Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | Lin
 
 ## Profil Singkat
 
-Lulusan S1 Teknik Informatika dari Universitas Pamulang dan alumni program Pertukaran Mahasiswa Merdeka (PMM Batch 4) di Universitas Sam Ratulangi, Manado. Memiliki fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
+Fresh Graduate of S1 Teknik Informatika dari Universitas Pamulang dan alumni program Pertukaran Mahasiswa Merdeka (PMM Batch 4) di Universitas Sam Ratulangi, Manado. Memiliki keahlian sebagai Full-Stack & Android Developer dengan fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
 
 ---
 
 ## Pendidikan & Program Kampus Merdeka
 
-* **S1 Teknik Informatika** — Universitas Pamulang (2022 – Agustus 2026)  
+* **Fresh Graduate of S1 Teknik Informatika** — Universitas Pamulang (2022 – Agustus 2026)  
   Fokus studi: Rekayasa Perangkat Lunak, Kecerdasan Buatan (Machine Learning), dan Basis Data. IPK: 3,65.
 * **Pertukaran Mahasiswa Merdeka (PMM Batch 4)** — Universitas Sam Ratulangi, Manado (Januari 2024 – Juni 2024)  
   Program Inbound Kemendikbudristek: Mengikuti perkuliahan lintas fakultas (Teknik Mesin dan FMIPA) serta eksplorasi budaya dan wawasan kebangsaan melalui Modul Nusantara.
