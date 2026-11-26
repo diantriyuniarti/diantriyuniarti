@@ -4,13 +4,13 @@
 
 Fresh Graduate of Informatics Engineering at Universitas Pamulang (2022–August 2026) and Alumni of Pertukaran Mahasiswa Merdeka (PMM Batch 4) at Universitas Sam Ratulangi, Manado.
 
-🌐 **Portfolio:** [diantriyuniarti.github.io](https://diantriyuniarti.github.io)  
+🔗 **Portfolio:** [diantriyuniarti.github.io](https://diantriyuniarti.github.io)  
 💼 **LinkedIn:** [Dian Tri Yuniarti](https://linkedin.com/in/dian-tri-yuniarti-367890447)  
-📧 **Email:** diantriyuniarti025@gmail.com
+✉️ **Email:** diantriyuniarti025@gmail.com
 
 ---
 
-## 👩‍💻 About Me
+## 💻 About Me
 
 I am a Fresh Graduate of Informatics Engineering from Universitas Pamulang with a strong interest and practical experience in software development, particularly Full-Stack Web Development, Android Development, and Machine Learning.
 
@@ -20,7 +20,7 @@ I also hold a Programmer Competency Certification from LSP Informatika/BNSP and 
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Technical Skills
 
 **Programming Languages**
 - PHP
@@ -57,7 +57,7 @@ I also hold a Programmer Competency Certification from LSP Informatika/BNSP and 
 
 ---
 
-## 🚀 Featured Projects
+## 📂 Featured Projects
 
 Here are some of the projects I have developed:
 
@@ -67,7 +67,7 @@ Here are some of the projects I have developed:
 
 ---
 
-## 🎓 Education
+## 📚 Education
 
 **Universitas Pamulang**  
 Bachelor of Informatics Engineering (S1 Teknik Informatika)  
@@ -78,7 +78,7 @@ Pertukaran Mahasiswa Merdeka (PMM) Batch 4
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏅 Achievements & Certifications
 
 - Programmer Competency Certification – LSP Informatika/BNSP.
 - Hope Award Winner (Juara Harapan 1) – National Poster Competition.
@@ -87,7 +87,7 @@ Pertukaran Mahasiswa Merdeka (PMM) Batch 4
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=diantriyuniarti&show_icons=true&theme=default)
 
@@ -95,7 +95,7 @@ Pertukaran Mahasiswa Merdeka (PMM) Batch 4
 
 ---
 
-## 📫 Let's Connect!
+## 🔗 Let's Connect
 
 I'm open to opportunities, collaborations, and projects related to Software Development, Web Development, Android Development, and Machine Learning.
 
