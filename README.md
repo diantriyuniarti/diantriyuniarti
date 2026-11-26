@@ -57,7 +57,7 @@ I also hold a Programmer Competency Certification from LSP Informatika/BNSP and 
 
 ---
 
-## [ ] Featured Projects
+## ૮₍ ˃ ⤙ ˂ ₎ა Featured Projects
 
 Here are some of the projects I have developed:
 
@@ -67,7 +67,7 @@ Here are some of the projects I have developed:
 
 ---
 
-## ꒰ Education ꒱
+## ꒰ა Education ໒꒱
 
 **Universitas Pamulang**  
 Bachelor of Informatics Engineering (S1 Teknik Informatika)  
@@ -87,7 +87,7 @@ Pertukaran Mahasiswa Merdeka (PMM) Batch 4
 
 ---
 
-## ౨ৎ GitHub Statistics
+## ౨ৎ GitHub Statistics ౨ৎ
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=diantriyuniarti&show_icons=true&theme=default)
 
