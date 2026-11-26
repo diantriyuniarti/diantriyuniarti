@@ -1,129 +1,63 @@
-<div align="center">
+# Dian Tri Yuniarti
 
-# 👋 Halo, Saya Dian Tri Yuniarti!
+Software Developer | Machine Learning & Web Development  
+Lulusan S1 Teknik Informatika, Fakultas Ilmu Komputer, Universitas Pamulang.
 
-### 💻 Web & Software Developer | 🤖 Machine Learning Practitioner | 🎨 UI/UX Enthusiast
-*Fresh Graduate S1 Teknik Informatika — Universitas Pamulang (IPK: 3.65 / 4.00)*
-
-[![Website Portofolio](https://img.shields.io/badge/Live_Portfolio-diantriyuniarti.github.io-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://diantriyuniarti.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dian_Tri_Yuniarti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/diantriyuniarti)
-[![Gmail](https://img.shields.io/badge/Email-diantriyuniarti025@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diantriyuniarti025@gmail.com)
+Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/diantriyuniarti](https://linkedin.com/in/diantriyuniarti) | Email: diantriyuniarti025@gmail.com
 
 ---
 
-</div>
+## Profil Singkat
 
-## 👩‍💻 Tentang Saya
-
-Saya adalah lulusan Sarjana Komputer (S.Kom) dari Universitas Pamulang dengan spesialisasi dalam **pengembangan sistem web full-stack** dan **kecerdasan buatan (Machine Learning)**. 
-- 🎓 Lulus dengan predikat **Sangat Memuaskan (IPK 3.65)**.
-- 📜 Penulis artikel ilmiah terbitan **Jurnal OKTAL (Vol. 4 No. 01, Januari 2025)** tentang sistem inventaris pergudangan berbasis web.
-- 🏆 Tersertifikasi Profesi **LSP Informatika / BNSP** skema **Programmer** dengan kompetensi penulisan kode berstandar industri dan database ACID transaction.
-- 💡 Tertarik pada perancangan arsitektur perangkat lunak yang scalable, clean code, serta integrasi model machine learning ke dalam antarmuka web interaktif.
+Lulusan Sarjana Komputer dari Universitas Pamulang dengan fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
 
 ---
 
-## 🚀 Proyek Pilihan (Featured Projects)
+## Repositori Pilihan
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🧠 AnxietyCheck (ML Skripsi)</h3>
-      <p align="center">
-        <a href="https://github.com/diantriyuniarti/anxietycheck-svm-gad7">
-          <img src="https://img.shields.io/badge/Machine%20Learning-SVM%20%7C%20Flask-blue" alt="Badge">
-        </a>
-      </p>
-      <p>Sistem skrining dini kesehatan mental Gen Z berbasis kuisioner klinis <b>GAD-7</b> menggunakan algoritma <b>Support Vector Machine (SVM)</b> dengan skema One-vs-One multi-class. Mencapai <b>Akurasi Pengujian 100%</b> dan <b>F1-Score 99.19%</b> pada 554 responden.</p>
-      <p><b>Tech Stack:</b> Python, Scikit-Learn, Flask, Joblib, MySQL, Tailwind CSS</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">📦 Kopiluvium Stock Keeper</h3>
-      <p align="center">
-        <a href="https://github.com/diantriyuniarti/kopi-luvium-stock-keeper">
-          <img src="https://img.shields.io/badge/Published-Jurnal%20OKTAL%202025-green" alt="Badge">
-        </a>
-      </p>
-      <p>Sistem informasi inventory pergudangan bahan baku real-time untuk outlet kedai kopi. Memiliki fitur pelacakan stok otomatis, peringatan stok menipis (<i>low stock threshold</i>), mutasi barang masuk/keluar, dan export laporan audit.</p>
-      <p><b>Tech Stack:</b> React 18, TypeScript, Tailwind CSS, Vite, Lucide Icons, SQL</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🧾 Sistem Faktur Penjualan</h3>
-      <p align="center">
-        <a href="https://github.com/diantriyuniarti/sistem-faktur-penjualan">
-          <img src="https://img.shields.io/badge/Sertifikasi-BNSP%20%2F%20LSP%20Programmer-purple" alt="Badge">
-        </a>
-      </p>
-      <p>Aplikasi web manajemen transaksi penjualan dan pembuatan faktur otomatis. Dibangun menggunakan konsep <b>Object-Oriented Programming (OOP)</b>, pencegahan SQL Injection dengan <i>Prepared Statements</i>, serta integritas data dengan <i>Database Transactions</i>.</p>
-      <p><b>Tech Stack:</b> PHP 8 (OOP), MySQL, Bootstrap 5, PDF Invoice Generator</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🏫 SPMB SMAN 1 Astanajapura</h3>
-      <p align="center">
-        <a href="https://github.com/diantriyuniarti/spmb-sman1-astanajapura">
-          <img src="https://img.shields.io/badge/Full--Stack-PHP%20%26%20MySQL-orange" alt="Badge">
-        </a>
-      </p>
-      <p>Portal Penerimaan Peserta Didik Baru (SPMB) sekolah tingkat menengah atas. Dilengkapi pendaftaran online interaktif, cetak bukti pendaftaran resmi ber-kop dinas pendidikan, pelacak status seleksi mandiri, dan portal verifikasi panitia.</p>
-      <p><b>Tech Stack:</b> PHP, MySQL, SQLite, Tailwind CSS, JavaScript AJAX</p>
-    </td>
-  </tr>
-</table>
+### 1. AnxietyCheck (Skripsi - Machine Learning & Web)
+Aplikasi klasifikasi tingkat kecemasan Generasi Z berbasis instrumen GAD-7 menggunakan algoritma Support Vector Machine (SVM) skema One-vs-One (OvO). Menggunakan dataset 554 responden, pipeline pengujian 5-fold cross validation, dan evaluasi matematis fungsi primal vs dual.  
+* Stack: Python, Flask, Scikit-Learn, Joblib, MySQL, SQLite, Bootstrap  
+* Repositori: [anxietycheck-svm-gad7](https://github.com/diantriyuniarti/anxietycheck-svm-gad7)
+
+### 2. Sistem Informasi Faktur Penjualan (Uji Kompetensi LSP Programmer)
+Aplikasi pengelolaan transaksi penjualan, pencatatan master pelanggan, inventaris produk, kalkulasi PPN/DP otomatis, dan cetak invoice. Menerapkan arsitektur Object-Oriented Programming (OOP), prepared statements, serta database transactions (ACID).  
+* Stack: PHP Native OOP, MySQL, Bootstrap  
+* Repositori: [sistem-faktur-penjualan](https://github.com/diantriyuniarti/sistem-faktur-penjualan)
+
+### 3. Kopiluvium Stock Keeper (Sistem Inventaris Gudang)
+Sistem informasi inventaris bahan baku pergudangan kedai kopi untuk memantau stok secara real-time, mendeteksi batas stok minimum, dan mencatat mutasi barang masuk/keluar. Hasil perancangan telah dipublikasikan di Jurnal OKTAL (Vol. 4 No. 01, Januari 2025).  
+* Stack: React, TypeScript, Tailwind CSS, Vite, SQL  
+* Repositori: [kopi-luvium-stock-keeper](https://github.com/diantriyuniarti/kopi-luvium-stock-keeper)
+
+### 4. Sistem PPDB Online Sekolah (Laravel 8)
+Aplikasi penerimaan peserta didik baru berbasis web dengan fitur registrasi akun siswa, verifikasi berkas oleh panitia, cetak bukti tanda pendaftaran (PDF), dan ekspor data pendaftar ke spreadsheet Excel.  
+* Stack: Laravel 8, MySQL, DomPDF, Maatwebsite Excel, Bootstrap  
+* Repositori: [sistem-ppdb-laravel](https://github.com/diantriyuniarti/sistem-ppdb-laravel)
+
+### 5. Aplikasi Manajemen & Presensi Karyawan Android
+Aplikasi mobile Android untuk pencatatan dan pengelolaan data karyawan, integrasi Google Maps API untuk penentuan titik lokasi, speech recognition (voice input), sensor perangkat, dan penyimpanan lokal SQLite.  
+* Stack: Android SDK (Java), SQLite, Google Maps API  
+* Repositori: [aplikasi-android-karyawan](https://github.com/diantriyuniarti/aplikasi-android-karyawan)
+
+### 6. Aplikasi Antrian Apotik
+Aplikasi antrian dan manajemen status resep obat berbasis desktop GUI dengan pemanggilan antrian FIFO dan integrasi database JDBC MySQL.  
+* Stack: Java Swing, Apache NetBeans, MySQL  
+* Repositori: [aplikasi-antrian-apotik](https://github.com/diantriyuniarti/aplikasi-antrian-apotik)
 
 ---
 
-## 🛠️ Keahlian & Teknologi (Tech Stack)
+## Keahlian Teknis
 
-<table>
-  <tr>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40" alt="PHP" />
-      <br>PHP
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-      <br>Python
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" />
-      <br>TypeScript
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React" />
-      <br>React
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind" />
-      <br>Tailwind CSS
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" />
-      <br>MySQL
-    </td>
-    <td align="center" width="100">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" />
-      <br>Git & GitHub
-    </td>
-  </tr>
-</table>
+* Bahasa Pemrograman: PHP, Python, Java, JavaScript, TypeScript, SQL
+* Framework & Library: Laravel, Flask, React, Scikit-Learn, Bootstrap, Tailwind CSS
+* Basis Data: MySQL / MariaDB, SQLite
+* Tools & Lingkungan Kerja: Git, GitHub, Apache NetBeans, Android Studio, VS Code, XAMPP
 
 ---
 
-## 📈 Statistik GitHub
+## Kontak
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diantriyuniarti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Statistik GitHub Dian" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diantriyuniarti&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa Pemrograman Terbanyak" height="165" />
-</div>
-
----
-
-<div align="center">
-  <sub>Portofolio Resmi © 2026 Dian Tri Yuniarti. Dibuat dengan dedikasi untuk inovasi teknologi.</sub>
-</div>
+* Email: diantriyuniarti025@gmail.com
+* LinkedIn: [linkedin.com/in/diantriyuniarti](https://linkedin.com/in/diantriyuniarti)
+* Website: [diantriyuniarti.github.io](https://diantriyuniarti.github.io)
