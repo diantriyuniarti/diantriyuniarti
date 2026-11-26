@@ -3,7 +3,7 @@
 Software Developer | Machine Learning & Web Development  
 S1 Teknik Informatika, Universitas Pamulang (2022 – Agustus 2026) | Alumni PMM 4 Universitas Sam Ratulangi, Manado
 
-Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/diantriyuniarti](https://linkedin.com/in/diantriyuniarti) | Email: diantriyuniarti025@gmail.com
+Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/dian-tri-yuniarti-367890447](https://www.linkedin.com/in/dian-tri-yuniarti-367890447/) | Email: diantriyuniarti025@gmail.com
 
 ---
 
@@ -68,5 +68,5 @@ Aplikasi antrian dan manajemen status resep obat berbasis desktop GUI dengan pem
 ## Kontak
 
 * Email: diantriyuniarti025@gmail.com
-* LinkedIn: [linkedin.com/in/diantriyuniarti](https://linkedin.com/in/diantriyuniarti)
+* LinkedIn: [linkedin.com/in/dian-tri-yuniarti-367890447](https://www.linkedin.com/in/dian-tri-yuniarti-367890447/)
 * Website: [diantriyuniarti.github.io](https://diantriyuniarti.github.io)
