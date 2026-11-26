@@ -1,7 +1,7 @@
 # Dian Tri Yuniarti
 
 Software Developer | Machine Learning & Web Development  
-Mahasiswa Teknik Informatika, Fakultas Ilmu Komputer, Universitas Pamulang.
+Mahasiswa Teknik Informatika, Universitas Pamulang | Alumni PMM 4 Universitas Sam Ratulangi, Manado
 
 Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/diantriyuniarti](https://linkedin.com/in/diantriyuniarti) | Email: diantriyuniarti025@gmail.com
 
@@ -9,7 +9,16 @@ Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | Lin
 
 ## Profil Singkat
 
-Mahasiswa Teknik Informatika dari Universitas Pamulang dengan fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
+Mahasiswa Teknik Informatika dari Universitas Pamulang dan alumni program Pertukaran Mahasiswa Merdeka (PMM Batch 4) di Universitas Sam Ratulangi, Manado. Memiliki fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
+
+---
+
+## Pendidikan & Program Kampus Merdeka
+
+* **S1 Teknik Informatika** — Universitas Pamulang (2022 - Sekarang)  
+  Fokus studi: Rekayasa Perangkat Lunak, Kecerdasan Buatan (Machine Learning), dan Basis Data.
+* **Pertukaran Mahasiswa Merdeka (PMM Batch 4)** — Universitas Sam Ratulangi, Manado (Januari - Juni 2024)  
+  Program Inbound Kemendikbudristek: Mengikuti perkuliahan lintas fakultas (Teknik Mesin dan FMIPA), eksplorasi budaya dan wawasan kebangsaan melalui Modul Nusantara, serta perancangan antarmuka sistem informasi.
 
 ---
 
