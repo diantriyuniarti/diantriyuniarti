@@ -1,72 +1,106 @@
-# Dian Tri Yuniarti
+# Hi, I'm Dian Tri Yuniarti! 👋
 
-Full-Stack & Android Developer | Machine Learning & Web Development  
-Fresh Graduate of S1 Teknik Informatika, Universitas Pamulang (2022 – Agustus 2026) | Alumni PMM 4 Universitas Sam Ratulangi, Manado
+### Full-Stack & Android Developer | Machine Learning Enthusiast
 
-Portofolio: [diantriyuniarti.github.io](https://diantriyuniarti.github.io) | LinkedIn: [linkedin.com/in/dian-tri-yuniarti-367890447](https://www.linkedin.com/in/dian-tri-yuniarti-367890447/) | Email: diantriyuniarti025@gmail.com
+Fresh Graduate of Informatics Engineering at Universitas Pamulang (2022–August 2026) and Alumni of Pertukaran Mahasiswa Merdeka (PMM Batch 4) at Universitas Sam Ratulangi, Manado.
 
----
-
-## Profil Singkat
-
-Fresh Graduate of S1 Teknik Informatika dari Universitas Pamulang dan alumni program Pertukaran Mahasiswa Merdeka (PMM Batch 4) di Universitas Sam Ratulangi, Manado. Memiliki keahlian sebagai Full-Stack & Android Developer dengan fokus pada rekayasa perangkat lunak (web dan mobile) serta penerapan algoritma machine learning untuk klasifikasi data. Memiliki pengalaman membangun sistem informasi berbasis PHP, Python, Java, dan JavaScript/TypeScript, didukung sertifikasi kompetensi programmer dari LSP Informatika/BNSP serta publikasi artikel ilmiah di jurnal nasional terakreditasi.
+🌐 **Portfolio:** [diantriyuniarti.github.io](https://diantriyuniarti.github.io)  
+💼 **LinkedIn:** [Dian Tri Yuniarti](https://linkedin.com/in/dian-tri-yuniarti-367890447)  
+📧 **Email:** diantriyuniarti025@gmail.com
 
 ---
 
-## Pendidikan & Program Kampus Merdeka
+## 👩‍💻 About Me
 
-* **Fresh Graduate of S1 Teknik Informatika** — Universitas Pamulang (2022 – Agustus 2026)  
-  Fokus studi: Rekayasa Perangkat Lunak, Kecerdasan Buatan (Machine Learning), dan Basis Data. IPK: 3,65.
-* **Pertukaran Mahasiswa Merdeka (PMM Batch 4)** — Universitas Sam Ratulangi, Manado (Januari 2024 – Juni 2024)  
-  Program Inbound Kemendikbudristek: Mengikuti perkuliahan lintas fakultas (Teknik Mesin dan FMIPA) serta eksplorasi budaya dan wawasan kebangsaan melalui Modul Nusantara.
+I am a Fresh Graduate of Informatics Engineering from Universitas Pamulang with a strong interest and practical experience in software development, particularly Full-Stack Web Development, Android Development, and Machine Learning.
 
----
+I have experience developing web-based information systems and Android applications, as well as implementing machine learning algorithms for data classification. I enjoy building functional, user-friendly, and efficient applications while continuously improving my technical skills.
 
-## Repositori Pilihan
-
-### 1. AnxietyCheck (Skripsi - Machine Learning & Web)
-Aplikasi klasifikasi tingkat kecemasan Generasi Z berbasis instrumen GAD-7 menggunakan algoritma Support Vector Machine (SVM) skema One-vs-One (OvO). Menggunakan dataset 554 responden, pipeline pengujian 5-fold cross validation, dan evaluasi matematis fungsi primal vs dual.  
-* Stack: Python, Flask, Scikit-Learn, Joblib, MySQL, SQLite, Bootstrap  
-* Repositori: [anxietycheck-svm-gad7](https://github.com/diantriyuniarti/anxietycheck-svm-gad7)
-
-### 2. Sistem Informasi Faktur Penjualan (Uji Kompetensi LSP Programmer)
-Aplikasi pengelolaan transaksi penjualan, pencatatan master pelanggan, inventaris produk, kalkulasi PPN/DP otomatis, dan cetak invoice. Menerapkan arsitektur Object-Oriented Programming (OOP), prepared statements, serta database transactions (ACID).  
-* Stack: PHP Native OOP, MySQL, Bootstrap  
-* Repositori: [sistem-faktur-penjualan](https://github.com/diantriyuniarti/sistem-faktur-penjualan)
-
-### 3. Kopiluvium Stock Keeper (Sistem Inventaris Gudang)
-Sistem informasi inventaris bahan baku pergudangan kedai kopi untuk memantau stok secara real-time, mendeteksi batas stok minimum, dan mencatat mutasi barang masuk/keluar. Hasil perancangan telah dipublikasikan di Jurnal OKTAL (Vol. 4 No. 01, Januari 2025).  
-* Stack: React, TypeScript, Tailwind CSS, Vite, SQL  
-* Repositori: [kopi-luvium-stock-keeper](https://github.com/diantriyuniarti/kopi-luvium-stock-keeper)
-
-### 4. Sistem PPDB Online Sekolah (Laravel 8)
-Aplikasi penerimaan peserta didik baru berbasis web dengan fitur registrasi akun siswa, verifikasi berkas oleh panitia, cetak bukti tanda pendaftaran (PDF), dan ekspor data pendaftar ke spreadsheet Excel.  
-* Stack: Laravel 8, MySQL, DomPDF, Maatwebsite Excel, Bootstrap  
-* Repositori: [sistem-ppdb-laravel](https://github.com/diantriyuniarti/sistem-ppdb-laravel)
-
-### 5. Aplikasi Manajemen & Presensi Karyawan Android
-Aplikasi mobile Android untuk pencatatan dan pengelolaan data karyawan, integrasi Google Maps API untuk penentuan titik lokasi, speech recognition (voice input), sensor perangkat, dan penyimpanan lokal SQLite.  
-* Stack: Android SDK (Java), SQLite, Google Maps API  
-* Repositori: [aplikasi-android-karyawan](https://github.com/diantriyuniarti/aplikasi-android-karyawan)
-
-### 6. Aplikasi Antrian Apotik
-Aplikasi antrian dan manajemen status resep obat berbasis desktop GUI dengan pemanggilan antrian FIFO dan integrasi database JDBC MySQL.  
-* Stack: Java Swing, Apache NetBeans, MySQL  
-* Repositori: [aplikasi-antrian-apotik](https://github.com/diantriyuniarti/aplikasi-antrian-apotik)
+I also hold a Programmer Competency Certification from LSP Informatika/BNSP and have experience publishing scientific articles in accredited national journals.
 
 ---
 
-## Keahlian Teknis
+## 🛠️ Technical Skills
 
-* Bahasa Pemrograman: PHP, Python, Java, JavaScript, TypeScript, SQL
-* Framework & Library: Laravel, Flask, React, Scikit-Learn, Bootstrap, Tailwind CSS
-* Basis Data: MySQL / MariaDB, SQLite
-* Tools & Lingkungan Kerja: Git, GitHub, Apache NetBeans, Android Studio, VS Code, XAMPP
+**Programming Languages**
+- PHP
+- Python
+- Java
+- JavaScript
+- TypeScript
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- PHP Native
+- MySQL
+
+**Mobile Development**
+- Android Studio
+- Java
+- XML
+
+**Machine Learning & Data Science**
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Support Vector Machine (SVM)
+
+**Tools & Technologies**
+- Git & GitHub
+- Visual Studio Code
+- Android Studio
+- XAMPP
+- MySQL
 
 ---
 
-## Kontak
+## 🚀 Featured Projects
 
-* Email: diantriyuniarti025@gmail.com
-* LinkedIn: [linkedin.com/in/dian-tri-yuniarti-367890447](https://www.linkedin.com/in/dian-tri-yuniarti-367890447/)
-* Website: [diantriyuniarti.github.io](https://diantriyuniarti.github.io)
+Here are some of the projects I have developed:
+
+- **[Web-Based Information System](https://github.com/diantriyuniarti/sistem-faktur-penjualan)** – Development of information systems using PHP and MySQL.
+- **[Android Application Development](https://github.com/diantriyuniarti/aplikasi-android-karyawan)** – Building functional Android applications using Android Studio and Java.
+- **[Anxiety Disorder Early Detection Application](https://github.com/diantriyuniarti/anxietycheck-svm-gad7)** – Research and development of an application using the Support Vector Machine (SVM) algorithm for anxiety level classification.
+
+---
+
+## 🎓 Education
+
+**Universitas Pamulang**  
+Bachelor of Informatics Engineering (S1 Teknik Informatika)  
+2022 – August 2026
+
+**Universitas Sam Ratulangi, Manado**  
+Pertukaran Mahasiswa Merdeka (PMM) Batch 4
+
+---
+
+## 🏆 Achievements & Certifications
+
+- Programmer Competency Certification – LSP Informatika/BNSP.
+- Hope Award Winner (Juara Harapan 1) – National Poster Competition.
+- Participant – Pertukaran Mahasiswa Merdeka (PMM) Batch 4, Universitas Sam Ratulangi.
+- Scientific Article Publication – Accredited National Journal.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=diantriyuniarti&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=diantriyuniarti&layout=compact&theme=default)
+
+---
+
+## 📫 Let's Connect!
+
+I'm open to opportunities, collaborations, and projects related to Software Development, Web Development, Android Development, and Machine Learning.
+
+Feel free to connect with me!
+
+- Portfolio: https://diantriyuniarti.github.io
+- LinkedIn: https://linkedin.com/in/dian-tri-yuniarti-367890447
+- Email: diantriyuniarti025@gmail.com
